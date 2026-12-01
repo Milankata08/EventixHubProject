@@ -1,4 +1,4 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using EventTixHub.Web.ViewModels;
 using Microsoft.AspNetCore.Identity;
@@ -62,3 +62,4 @@ public class AccountController(UserService userService, SignInManager<User> sign
         return View();
     }
 }
+

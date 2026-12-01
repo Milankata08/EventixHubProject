@@ -23,3 +23,4 @@ public class ProfileEditVM
     [Phone(ErrorMessage = "Невалиден телефонен номер."), StringLength(20, ErrorMessage = "Телефонът може да е до {1} символа."), Display(Name = "Телефон")]
     public string? PhoneNumber { get; set; }
 }
+

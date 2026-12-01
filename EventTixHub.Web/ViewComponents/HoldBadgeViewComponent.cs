@@ -22,3 +22,4 @@ public class HoldBadgeViewComponent(OrderService orderService, TimeProvider cloc
         return View(new HoldBadgeVM(cart.SecondsLeft(clock.GetLocalNow().DateTime), false));
     }
 }
+

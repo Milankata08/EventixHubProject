@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace EventTixHub.Web.Models;
+namespace EventTixHub.Web.Entities;
 
 public class Review : BaseEntity
 {
@@ -18,3 +18,5 @@ public class Review : BaseEntity
 
     public DateTime CreatedAt { get; set; }
 }
+
+

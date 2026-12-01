@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 using System.Linq.Expressions;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 
 namespace EventTixHub.Web.Services;
 
@@ -88,3 +88,4 @@ public static class BookingRules
     public static bool Overlaps(DateTime startA, int durationMinutesA, DateTime startB, int durationMinutesB) =>
         startA < startB.AddMinutes(durationMinutesB) && startB < startA.AddMinutes(durationMinutesA);
 }
+

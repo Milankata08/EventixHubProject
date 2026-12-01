@@ -1,6 +1,6 @@
 using System.Security.Cryptography;
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using Microsoft.EntityFrameworkCore;
 
 namespace EventTixHub.Web.Services;
@@ -52,7 +52,7 @@ public class OrderService(
     private async Task DropHoldsAsync(IReadOnlyCollection<Ticket> holds, string conflictMessage)
     {
         foreach (var t in holds)
-            tickets.Remove(t);
+            await tickets.RemoveAsync(t);
         await SaveAsync(conflictMessage);
     }
 
@@ -136,7 +136,7 @@ public class OrderService(
             && t.Order.UserId == userId && t.Order.Status == OrderStatus.Pending)
             ?? throw new BookingException("Билетът не е намерен в количката.");
 
-        tickets.Remove(ticket);
+        await tickets.RemoveAsync(ticket);
         await SaveAsync("Билетът току-що беше променен. Опреснете количката.");
     }
 
@@ -244,3 +244,4 @@ public class OrderService(
     public Task<Order?> GetUserOrderAsync(int userId, int orderId) =>
         orders.Query().FirstOrDefaultAsync(o => o.Id == orderId && o.UserId == userId);
 }
+

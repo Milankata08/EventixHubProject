@@ -1,4 +1,4 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 
 namespace EventTixHub.Web.Services;
 
@@ -17,3 +17,4 @@ public record CartDto(
     // Seconds until the soonest hold in the cart ends; 0 for an empty cart.
     public int SecondsLeft(DateTime now) => EarliestExpiry is { } expiry ? BookingRules.SecondsLeft(expiry, now) : 0;
 }
+

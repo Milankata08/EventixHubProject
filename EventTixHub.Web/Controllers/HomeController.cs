@@ -1,5 +1,5 @@
 using System.Diagnostics;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using EventTixHub.Web.ViewModels;
 using Microsoft.AspNetCore.Mvc;
@@ -23,3 +23,4 @@ public class HomeController(EventService eventService) : Controller
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
     public IActionResult Status(int id) => View(id);
 }
+

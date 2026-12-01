@@ -18,3 +18,4 @@ public static class PagingExtensions
         return new PagedResult<T>(items, page, pageSize, total);
     }
 }
+

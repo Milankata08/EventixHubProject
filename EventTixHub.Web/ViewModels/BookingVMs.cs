@@ -73,3 +73,4 @@ public class PaymentVM
     [Required(ErrorMessage = "CVV е задължителен."), RegularExpression(@"^\d{3,4}$", ErrorMessage = "CVV трябва да е 3 или 4 цифри."), Display(Name = "CVV")]
     public string Cvv { get; set; } = "";
 }
+

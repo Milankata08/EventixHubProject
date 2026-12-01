@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace EventTixHub.Web.Models;
+namespace EventTixHub.Web.Entities;
 
 // Persisted as int; index filters depend on these values - never reorder.
 public enum EventType
@@ -36,3 +36,5 @@ public enum ConcessionType
     [Display(Name = "Студент")] Student,
     [Display(Name = "Пенсионер")] Pensioner
 }
+
+

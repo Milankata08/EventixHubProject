@@ -1,4 +1,4 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 
 namespace EventTixHub.Web.Services;
 
@@ -25,3 +25,4 @@ public static class OccupancyQueries
             s.Tickets.AsQueryable().Count(held), s.Event.Type));
     }
 }
+

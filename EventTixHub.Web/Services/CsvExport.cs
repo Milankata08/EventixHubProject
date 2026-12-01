@@ -42,3 +42,4 @@ public static class CsvExport
         return s.IndexOfAny([';', '"', '\r', '\n']) >= 0 ? $"\"{s.Replace("\"", "\"\"")}\"" : s;
     }
 }
+

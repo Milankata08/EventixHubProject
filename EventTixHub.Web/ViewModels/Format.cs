@@ -1,7 +1,7 @@
 using System.Globalization;
 using System.Net;
 using Microsoft.AspNetCore.Html;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 
 namespace EventTixHub.Web.ViewModels;
@@ -86,3 +86,4 @@ public static class Format
     public static int LongestWord(string title) =>
         Math.Max(1, title.Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries).Select(w => w.Length).DefaultIfEmpty(1).Max());
 }
+

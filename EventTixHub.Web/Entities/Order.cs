@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using Microsoft.EntityFrameworkCore;
 
-namespace EventTixHub.Web.Models;
+namespace EventTixHub.Web.Entities;
 
 public class Order : BaseEntity
 {
@@ -50,3 +50,5 @@ public class Ticket : BaseEntity
 
     public DateTime? CancelledAt { get; set; }
 }
+
+

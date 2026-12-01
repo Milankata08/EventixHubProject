@@ -48,3 +48,4 @@ public class UsersController(UserService userService) : AdminController
         return RedirectToAction(nameof(Index));
     }
 }
+

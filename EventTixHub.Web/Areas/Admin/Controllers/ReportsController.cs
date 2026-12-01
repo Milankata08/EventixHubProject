@@ -17,3 +17,4 @@ public class ReportsController(ReportService reportService) : AdminController
         return File(bytes, "text/csv; charset=utf-8", $"spravka-{report.From:yyyyMMdd}-{report.To:yyyyMMdd}.csv");
     }
 }
+

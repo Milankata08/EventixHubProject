@@ -1,4 +1,4 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 
 namespace EventTixHub.Web.Services;
 
@@ -11,3 +11,4 @@ public record UserTicketDto(
 {
     public bool CanCancel { get; init; }
 }
+

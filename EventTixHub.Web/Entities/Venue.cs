@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace EventTixHub.Web.Models;
+namespace EventTixHub.Web.Entities;
 
 public class Venue : BaseEntity
 {
@@ -36,3 +36,5 @@ public class Seat : BaseEntity
 
     public SeatCategory Category { get; set; }
 }
+
+

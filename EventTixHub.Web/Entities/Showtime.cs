@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using Microsoft.EntityFrameworkCore;
 
-namespace EventTixHub.Web.Models;
+namespace EventTixHub.Web.Entities;
 
 public class Showtime : BaseEntity, IValidatableObject
 {
@@ -27,3 +27,5 @@ public class Showtime : BaseEntity, IValidatableObject
             yield return new ValidationResult("VipPrice must be >= StandardPrice.", [nameof(VipPrice)]);
     }
 }
+
+

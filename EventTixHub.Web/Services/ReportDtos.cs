@@ -13,3 +13,4 @@ public record SalesReport(
     DateTime From, DateTime To,
     IReadOnlyList<RevenueRowDto> ByEvent, IReadOnlyList<RevenueRowDto> ByVenue,
     IReadOnlyList<ShowtimeRowDto> Occupancy, IReadOnlyList<HourOccupancyDto> ByHour);
+

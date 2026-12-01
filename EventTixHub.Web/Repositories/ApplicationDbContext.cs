@@ -1,8 +1,8 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 
-namespace EventTixHub.Web.Data;
+namespace EventTixHub.Web.Repositories;
 
 public class ApplicationDbContext(DbContextOptions<ApplicationDbContext> options)
     : IdentityDbContext<User, Role, int>(options)

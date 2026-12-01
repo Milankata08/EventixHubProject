@@ -32,3 +32,4 @@ public class EventsApiController(EventService eventService) : ControllerBase
             e.PosterUrl, d.AverageRating, d.ReviewCount, d.Showtimes);
     }
 }
+

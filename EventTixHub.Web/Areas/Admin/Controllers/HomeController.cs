@@ -12,3 +12,4 @@ public class HomeController(ReportService reportService, EventService eventServi
         return View(new AdminDashboardVM(await reportService.GetDashboardAsync(), upcoming.Items));
     }
 }
+

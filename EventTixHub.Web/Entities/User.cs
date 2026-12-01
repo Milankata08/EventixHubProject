@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using Microsoft.AspNetCore.Identity;
 
-namespace EventTixHub.Web.Models;
+namespace EventTixHub.Web.Entities;
 
 public class User : IdentityUser<int>
 {
@@ -20,3 +20,5 @@ public class Role : IdentityRole<int>
     public Role() { }
     public Role(string name) : base(name) { }
 }
+
+

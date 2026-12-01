@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace EventTixHub.Web.Models;
+namespace EventTixHub.Web.Entities;
 
 public class Event : BaseEntity
 {
@@ -24,3 +24,5 @@ public class Event : BaseEntity
     public ICollection<Showtime> Showtimes { get; set; } = new List<Showtime>();
     public ICollection<Review> Reviews { get; set; } = new List<Review>();
 }
+
+

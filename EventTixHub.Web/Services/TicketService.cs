@@ -1,5 +1,5 @@
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using Microsoft.EntityFrameworkCore;
 
 namespace EventTixHub.Web.Services;
@@ -133,3 +133,4 @@ public class TicketService(
             t.Order.PromoCode == null ? null : t.Order.PromoCode.Code,
             t.Order.PromoCode == null ? 0 : t.Order.PromoCode.DiscountPercent));
 }
+

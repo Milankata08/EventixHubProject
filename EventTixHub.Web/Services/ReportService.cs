@@ -1,5 +1,5 @@
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using Microsoft.EntityFrameworkCore;
 
 namespace EventTixHub.Web.Services;
@@ -56,3 +56,4 @@ public class ReportService(IRepository<Ticket> tickets, IRepository<Showtime> sh
 
     private record Sale(int EventId, string EventTitle, int VenueId, string VenueName, decimal Price);
 }
+

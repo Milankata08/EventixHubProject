@@ -1,4 +1,4 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using EventTixHub.Web.ViewModels;
 using Microsoft.AspNetCore.Authorization;
@@ -47,3 +47,4 @@ public class ReviewsController(ReviewService reviewService) : Controller
     private RedirectToActionResult RedirectToDetails(int eventId) =>
         RedirectToAction("Details", "Events", new { id = eventId });
 }
+

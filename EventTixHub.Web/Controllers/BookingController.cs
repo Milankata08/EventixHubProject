@@ -1,4 +1,4 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using EventTixHub.Web.ViewComponents;
 using EventTixHub.Web.ViewModels;
@@ -140,3 +140,4 @@ public class BookingController(TicketService ticketService, OrderService orderSe
 
     private int SecondsLeft(CartDto? cart) => cart?.SecondsLeft(clock.GetLocalNow().DateTime) ?? 0;
 }
+

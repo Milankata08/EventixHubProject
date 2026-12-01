@@ -1,5 +1,5 @@
-using EventTixHub.Web.Data;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Repositories;
+using EventTixHub.Web.Entities;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
@@ -99,3 +99,4 @@ public class UserService(UserManager<User> users, IRepository<Order> orders)
             throw new BookingException(string.Join(" ", result.Errors.Select(e => e.Description)));
     }
 }
+

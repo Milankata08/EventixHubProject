@@ -1,4 +1,4 @@
-namespace EventTixHub.Web.Models;
+namespace EventTixHub.Web.Entities;
 
 public class ErrorViewModel
 {
@@ -6,3 +6,5 @@ public class ErrorViewModel
 
     public bool ShowRequestId => !string.IsNullOrEmpty(RequestId);
 }
+
+

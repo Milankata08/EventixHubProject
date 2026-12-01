@@ -1,9 +1,9 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 
-namespace EventTixHub.Web.Data;
+namespace EventTixHub.Web.Repositories;
 
 public static class DbSeeder
 {

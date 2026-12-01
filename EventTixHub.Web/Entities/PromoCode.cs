@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace EventTixHub.Web.Models;
+namespace EventTixHub.Web.Entities;
 
 public class PromoCode : BaseEntity, IValidatableObject
 {
@@ -29,3 +29,5 @@ public class PromoCode : BaseEntity, IValidatableObject
             yield return new ValidationResult("ValidUntil must be after ValidFrom.", [nameof(ValidUntil)]);
     }
 }
+
+

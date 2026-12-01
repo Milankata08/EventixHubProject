@@ -1,5 +1,5 @@
 using System.ComponentModel.DataAnnotations;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 
 namespace EventTixHub.Web.ViewModels;
@@ -48,3 +48,4 @@ public class ReviewVM
     [StringLength(1000, ErrorMessage = "Коментарът може да е до {1} символа.")]
     public string? Comment { get; set; }
 }
+

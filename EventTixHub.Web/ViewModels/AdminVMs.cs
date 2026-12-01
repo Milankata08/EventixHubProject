@@ -1,5 +1,5 @@
 using System.ComponentModel.DataAnnotations;
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 using EventTixHub.Web.Services;
 using Microsoft.AspNetCore.Mvc.ModelBinding;
 using Microsoft.AspNetCore.Mvc.ModelBinding.Validation;
@@ -195,3 +195,4 @@ public class PromoCodeFormVM : IValidatableObject
             yield return new ValidationResult($"Лимитът не може да е под вече използваните пъти ({TimesUsed}).", [nameof(UsageLimit)]);
     }
 }
+

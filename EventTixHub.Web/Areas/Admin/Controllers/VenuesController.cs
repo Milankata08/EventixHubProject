@@ -91,3 +91,4 @@ public class VenuesController(VenueService venueService) : AdminController
         return RedirectToAction(nameof(Index));
     }
 }
+

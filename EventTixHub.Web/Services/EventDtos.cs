@@ -1,4 +1,4 @@
-using EventTixHub.Web.Models;
+using EventTixHub.Web.Entities;
 
 namespace EventTixHub.Web.Services;
 
@@ -45,3 +45,4 @@ public record ReviewDto(int Id, int UserId, string Author, int Rating, string? C
 public record EventApiDto(
     int Id, string Title, string? Description, EventType Type, string Genre, int DurationMinutes,
     string? PosterUrl, double? AverageRating, int ReviewCount, IReadOnlyList<ShowtimeCardDto> Showtimes);
+

@@ -10,3 +10,4 @@ public record PagerVM(int Page, int TotalPages, IReadOnlyDictionary<string, stri
         return data;
     }
 }
+

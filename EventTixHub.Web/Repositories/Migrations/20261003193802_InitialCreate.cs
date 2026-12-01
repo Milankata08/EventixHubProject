@@ -1,9 +1,9 @@
-﻿using System;
+using System;
 using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
-namespace EventTixHub.Web.Data.Migrations
+namespace EventTixHub.Web.Repositories.Migrations
 {
     /// <inheritdoc />
     public partial class InitialCreate : Migration
@@ -522,3 +522,5 @@ namespace EventTixHub.Web.Data.Migrations
         }
     }
 }
+
+

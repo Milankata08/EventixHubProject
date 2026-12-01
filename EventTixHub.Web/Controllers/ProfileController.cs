@@ -51,3 +51,4 @@ public class ProfileController(UserService userService, TicketService ticketServ
         return RedirectToAction(nameof(Index));
     }
 }
+
